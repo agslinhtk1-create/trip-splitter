@@ -1,0 +1,183 @@
+:root {
+  --p50: #faf5ff;
+  --p100: #f3e8ff;
+  --p200: #e9d5ff;
+  --p300: #d8b4fe;
+  --p400: #c084fc;
+  --p500: #a855f7;
+  --p600: #9333ea;
+  --p700: #7e22ce;
+  --p800: #6b21a8;
+  --p900: #581c87;
+  --green: #16a34a;
+  --red: #dc2626;
+  --font-size: 18px;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font-size: var(--font-size); }
+
+body {
+  background: var(--p50);
+  color: var(--p900);
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  -webkit-tap-highlight-color: transparent;
+  padding-bottom: 80px;
+}
+
+.app { max-width: 720px; margin: 0 auto; padding: 16px; }
+
+h1 { font-size: 1.6rem; color: var(--p700); text-align: center; margin-bottom: 16px; }
+h2 { font-size: 1.2rem; color: var(--p700); margin-bottom: 12px; }
+h3 { font-size: 1.1rem; color: var(--p700); margin-bottom: 8px; }
+
+.card {
+  background: #fff;
+  border: 2px solid var(--p200);
+  border-radius: 16px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 8px rgba(147, 51, 234, 0.08);
+}
+
+input, select, button {
+  font-size: 1rem;
+  font-family: inherit;
+  min-height: 48px;
+}
+
+input, select {
+  width: 100%;
+  border: 2px solid var(--p200);
+  border-radius: 12px;
+  padding: 10px 12px;
+  background: #fff;
+  color: var(--p900);
+  outline: none;
+}
+
+input:focus, select:focus { border-color: var(--p500); }
+
+.btn {
+  width: 100%;
+  background: var(--p600);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.btn:active { background: var(--p700); }
+.btn.secondary { background: var(--p100); color: var(--p700); }
+.btn.danger { background: #fee2e2; color: var(--red); }
+
+.row { display: flex; gap: 8px; }
+.row > * { flex: 1; }
+.mt { margin-top: 12px; }
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: var(--p50);
+  padding: 12px;
+  border-radius: 12px;
+  margin-bottom: 8px;
+}
+
+.item .sub { font-size: 0.8rem; color: var(--p500); }
+
+.icon-btn {
+  background: none;
+  border: none;
+  color: var(--red);
+  font-size: 1.3rem;
+  cursor: pointer;
+  padding: 4px 8px;
+  min-height: auto;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th { background: var(--p100); color: var(--p800); padding: 10px; text-align: left; font-weight: 600; }
+td { padding: 10px; border-top: 1px solid var(--p100); }
+.right { text-align: right; }
+
+.tbl-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  border: 2px solid var(--p200);
+  background: #fff;
+}
+
+.total-row { background: var(--p50); font-weight: 700; }
+.total-row td { border-top: 2px solid var(--p300); }
+
+.pos { color: var(--green); font-weight: 700; }
+.neg { color: var(--red); font-weight: 700; }
+.muted { color: var(--p400); font-style: italic; }
+
+.tabs { display: flex; gap: 8px; margin-bottom: 16px; }
+.tab {
+  flex: 1;
+  padding: 10px;
+  border-radius: 12px;
+  border: 2px solid var(--p200);
+  background: #fff;
+  color: var(--p700);
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 48px;
+}
+.tab.active { background: var(--p600); color: #fff; border-color: var(--p600); }
+
+.settings-btn {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: var(--p500);
+  color: #fff;
+  border: none;
+  font-size: 1.4rem;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(147, 51, 234, 0.3);
+  z-index: 100;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 200;
+  display: flex;
+  align-items: flex-end;
+}
+
+.modal {
+  background: #fff;
+  width: 100%;
+  border-radius: 24px 24px 0 0;
+  padding: 24px;
+}
+
+.size-options { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 8px; margin: 12px 0; }
+.size-opt {
+  padding: 12px;
+  border-radius: 12px;
+  border: 2px solid var(--p200);
+  background: var(--p50);
+  color: var(--p700);
+  font-weight: 600;
+  cursor: pointer;
+  min-height: 48px;
+}
+.size-opt.active { background: var(--p500); color: #fff; border-color: var(--p500); }
+
+.empty { color: var(--p400); text-align: center; padding: 16px; }
+.back { color: var(--p600); font-weight: 600; cursor: pointer; background: none; border: none; margin-bottom: 12px; min-height: auto; }
